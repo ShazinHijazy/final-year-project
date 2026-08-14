@@ -1188,53 +1188,6 @@ The following areas are potential extensions of the current platform:
 
 ---
 
-# Mermaid Diagrams
-
-The current repository does **not** contain dedicated `.mmd` Mermaid source files.
-
-For this version of the README, Mermaid diagrams are therefore embedded directly inside the document so that the architecture and simulation logic remain visible without introducing files that do not currently exist in the repository.
-
-A future documentation structure can separate them into:
-
-```text
-docs/
-└── diagrams/
-    ├── system-architecture.mmd
-    ├── simulation-loop.mmd
-    ├── leader-election.mmd
-    ├── mission-workflow.mmd
-    ├── swarm-coordination.mmd
-    ├── ai-copilot-sequence.mmd
-    └── hardware-integration.mmd
-```
-
-Once those files are committed, the README can be synchronized with the diagram source files.
-
----
-
-# Screenshots and Visual Documentation
-
-The repository currently does not expose a dedicated collection of application screenshots or image assets.
-
-Screenshots should be added only after capturing the actual running application rather than using generated or unrelated imagery.
-
-A recommended documentation structure is:
-
-```text
-docs/
-└── images/
-    ├── dashboard.png
-    ├── swarm-simulation.png
-    ├── mission-planning.png
-    ├── tactical-map.png
-    ├── architecture.png
-    └── ai-copilot.png
-```
-
-Once these are available, they can be displayed in the README using centered HTML blocks.
-
----
-
 # Interactive Simulation vs. Physical System
 
 It is important to distinguish the current project scope from future physical deployment.
